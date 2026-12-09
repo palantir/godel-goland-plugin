@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/nmiyake/pkg/dirs v1.1.0
-	github.com/palantir/godel/v2 v2.208.0
+	github.com/palantir/godel/v2 v2.210.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/cobra v1.10.2
@@ -20,13 +20,13 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-runewidth v0.0.31 // indirect
+	github.com/mattn/go-runewidth v0.0.32 // indirect
 	github.com/nmiyake/pkg/errorstringer v1.1.0 // indirect
-	github.com/palantir/pkg v1.3.0 // indirect
+	github.com/palantir/pkg v1.5.0 // indirect
 	github.com/palantir/pkg/matcher v1.3.0 // indirect
 	github.com/palantir/pkg/specdir v1.4.0 // indirect
-	github.com/palantir/witchcraft-go-error v1.52.0 // indirect
-	github.com/palantir/witchcraft-go-params v1.51.0 // indirect
+	github.com/palantir/witchcraft-go-error v1.53.0 // indirect
+	github.com/palantir/witchcraft-go-params v1.52.0 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
